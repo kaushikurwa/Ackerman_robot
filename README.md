@@ -10,6 +10,16 @@ This project implements an Ackerman steering model used in autonomous vehicles, 
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="docs/images/gazebo-world.png" width="85%" alt="Ackerman robot in the Gazebo world">
+</p>
+
+<!-- VIDEO: replace this line by dragging your .mp4 into the GitHub editor -->
+
+---
+
 ## Objective
 
 Design and implement a complete ROS 2 perception-to-action pipeline. The system reconstructs a partially defined simulation architecture, applies computer vision to identify a target, and controls an Ackerman-steered robot to navigate toward it autonomously.
@@ -41,6 +51,13 @@ Design and implement a complete ROS 2 perception-to-action pipeline. The system 
 
    * Generate steering and velocity commands
    * Apply Ackerman kinematics for motion
+
+<p align="center">
+  <img src="docs/images/robot-model.png" width="32%" alt="Robot model in RViz">
+  <img src="docs/images/vision-detection.png" width="32%" alt="Target detection output">
+  <img src="docs/images/robot-reaching-target.png" width="32%" alt="Robot reaching the target">
+</p>
+<p align="center"><em>Robot model, target detection, and the robot reaching the target.</em></p>
 
 ---
 
@@ -91,7 +108,6 @@ ros2 run vision_node vision_node
 
 ```bash
 ros2 run vision_node control_node
-```
 ```
 
 ---
