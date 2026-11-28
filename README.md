@@ -10,11 +10,6 @@ This project implements an Ackerman steering model used in autonomous vehicles, 
 
 ---
 
-## Demo
-
-<!-- VIDEO: replace this line by dragging your .mp4 into the GitHub editor -->
-
----
 
 ## Objective
 
